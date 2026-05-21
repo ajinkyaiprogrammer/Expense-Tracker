@@ -1,0 +1,135 @@
+.glassEffect-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 440px;
+  border-radius: 24px;
+  background-color: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 50px 0 rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+}
+
+.form-header-title {
+  font-weight: 700 !important;
+  margin-bottom: 5px !important;
+  letter-spacing: 0.5px !important;
+}
+
+.form-header-welcome {
+  font-weight: 500 !important;
+  margin-bottom: 5px !important;
+}
+
+.form-header-subtitle {
+  color: rgba(255, 255, 255, 0.6) !important;
+  margin-bottom: 20px !important;
+}
+
+.input-field-label {
+  font-weight: 500 !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.password-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-password-link {
+  font-size: 0.75rem !important;
+  color: rgba(255, 255, 255, 0.5) !important;
+  text-decoration: none !important;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline !important;
+}
+
+.custom-input {
+  margin-bottom: 12px !important;
+}
+
+.custom-input .MuiOutlinedInput-root {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.custom-input .MuiOutlinedInput-root fieldset {
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+.custom-input .MuiOutlinedInput-root:hover fieldset {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.custom-input .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.signin-button {
+  margin-bottom: 16px !important;
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+  background-color: #ffffff !important;
+  color: #4a00e0 !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  border-radius: 8px !important;
+}
+
+.signin-button:hover {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.form-divider {
+  margin-bottom: 16px !important;
+  color: rgba(255, 255, 255, 0.4) !important;
+  font-size: 0.75rem !important;
+}
+
+.form-divider::before,
+.form-divider::after {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.redirect-button {
+  text-transform: none !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+  background-color: rgba(255, 255, 255, 0.02) !important;
+  border-radius: 8px !important;
+}
+
+.redirect-button:hover {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.redirect-icon {
+  color: #ffffff !important;
+}
+
+.register-footer-redirect {
+  text-align: center;
+}
+
+.register-footer-redirect span {
+  font-size: 0.8rem !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.signup-highlight-link {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+.signup-highlight-link:hover {
+  text-decoration: underline !important;
+}

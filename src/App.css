@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  /* overflow: hidden; */
+}
+
+body {
+  font-family:
+    "Roboto",
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  background-color: #fafafa;
+  color: #1f2937;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+.side-bar {
+  width: 250px !important;
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+}
+
+.main-viewport {
+  box-sizing: border-box !important;
+  flex: 1 !important; /* takes remaining space */
+  background-color: #f8fafc;
+  /* padding: 20px; */
+  overflow-y: auto;
+}

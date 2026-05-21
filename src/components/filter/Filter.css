@@ -1,0 +1,36 @@
+/* Filter Main Button Styling (Keeps your default width) */
+.filter-dropdown-btn {
+  background-color: #6366f1 !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 8px 16px !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.filter-dropdown-btn:hover {
+  background-color: #4f46e5 !important;
+}
+
+.btn-start-icon {
+  font-size: 1rem !important;
+}
+
+/* Dropdown Options Layout Styling */
+.menu-item-option {
+  display: flex !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  font-weight: 400 !important;
+  color: #1f2937 !important;
+}
+
+/* Active State Styles */
+.menu-item-option.is-selected {
+  font-weight: 600 !important;
+  color: #3b82f6 !important;
+}
+
+.item-check-icon {
+  font-size: 0.9rem !important;
+}

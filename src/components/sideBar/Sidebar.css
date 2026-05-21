@@ -1,0 +1,125 @@
+/* Sidebar.css */
+
+.sidebar-drawer {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.sidebar-drawer .MuiDrawer-paper {
+  width: 280px;
+  box-sizing: border-box;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+}
+
+/* Logo Section Styles */
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  padding: 0 8px;
+  margin-bottom: 32px;
+}
+
+.logo-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-title {
+  font-weight: 700 !important;
+  color: #4f46e5 !important;
+}
+
+.brand-subtitle {
+  color: #4b5563 !important;
+  margin-left: 40px !important;
+  margin-top: -4px !important;
+  font-weight: 500 !important;
+}
+
+/* Navigation Menu Styles */
+.nav-list {
+  flex-grow: 1;
+  padding-top: 0 !important;
+}
+
+.nav-item {
+  margin-bottom: 8px;
+}
+
+.nav-button {
+  border-radius: 12px !important;
+  padding: 12px 16px !important;
+  color: #1f2937 !important;
+  transition: background-color 0.2s ease;
+}
+
+.nav-button:hover {
+  background-color: #f3f4f6 !important;
+}
+
+/* Active State Styles */
+.nav-button.active {
+  background-color: #eef2ff !important;
+  color: #4f46e5 !important;
+}
+
+.nav-icon {
+  min-width: 40px !important;
+  color: #6b7280 !important;
+}
+
+.nav-button.active .nav-icon {
+  color: #4f46e5 !important;
+}
+
+.card-logout-btn {
+  width: 100%;
+  background-color: #4f46e5 !important;
+  color: #ffffff !important;
+  text-transform: none !important;
+  border-radius: 8px !important;
+  padding: 10px 20px !important;
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
+  box-shadow: 0px 4px 12px rgba(59, 130, 246, 0.25) !important; /* Soft blue shadow glow */
+}
+
+.card-logout-btn:hover {
+  background-color: #2563eb !important;
+  box-shadow: none !important;
+}
+
+
+/* @media (max-width: 900px) {
+  .sidebar-drawer {
+    display: none;
+  }
+} */
+
+
+
+/* Bottom CTA Button Styles */
+/* .bottom-container {
+  margin-top: auto;
+  padding: 0 8px;
+} */
+
+/* .add-expense-btn {
+  background-color: #4338ca !important;
+  color: #ffffff !important;
+  text-transform: none !important;
+  border-radius: 30px !important;
+  padding: 12px 0 !important;
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+  box-shadow: none !important;
+} */
+
+/* .add-expense-btn:hover {
+  background-color: #3730a3 !important;
+  box-shadow: none !important;
+} */

@@ -1,0 +1,31 @@
+.fixed-glass-footer {
+  width: 100% !important;
+  box-shadow: none !important;
+
+  background: transparent !important;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+  overflow: hidden !important;
+}
+
+.footer-toolbar-layout {
+  min-height: 60px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 32px !important;
+  padding: 0 16px !important;
+}
+
+.footer-navigation-link {
+  font-size: 14px !important;
+  font-family: sans-serif !important;
+  color: rgba(255, 255, 255, 0.6) !important; 
+  text-decoration: none !important;
+  cursor: pointer !important;
+  transition: color 0.2s ease-in-out !important;
+}
+
+.footer-navigation-link:hover {
+  color: #ffffff !important; /* Crisp white on hover */
+}

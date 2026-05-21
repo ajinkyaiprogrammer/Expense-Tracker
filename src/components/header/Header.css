@@ -1,0 +1,102 @@
+/* Header.css */
+
+.app-header {
+  background-color: #ffffff !important;
+  color: #1f2937 !important;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.03) !important;
+  border-bottom: 1px solid #f3f4f6;
+  position: sticky !important;
+  top: 0;
+  right: 0;
+  padding-left: 15px;
+  width: 100% !important;
+  margin: auto;
+  /* z-index: 11; */
+}
+
+.header-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 32px !important;
+  min-height: 80px !important;
+}
+
+/* Left side header page title */
+.header-title-text {
+  font-weight: 700 !important;
+  color: #111827 !important;
+  font-size: 1.5rem !important;
+}
+
+/* Center Section: Input search styling */
+.header-search-container {
+  flex-grow: 1;
+  max-width: 480px;
+  margin: 0 32px;
+}
+
+.search-input-field {
+  background-color: #f9fafb;
+  border-radius: 8px;
+}
+
+.search-input-field fieldset {
+  border: 1px solid #e5e7eb !important;
+}
+
+.search-input-field .MuiOutlinedInput-root:hover fieldset {
+  border-color: #d1d5db !important;
+}
+
+.search-input-field .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #4f46e5 !important; 
+}
+
+/* Right Actions Panel Styling */
+.header-actions-panel {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.action-icon-btn {
+  color: #4f46e5 !important;
+  padding: 8px !important;
+}
+
+.action-icon-btn:hover {
+  background-color: #f5f3ff !important;
+}
+
+/* Profile Metadata Text Columns */
+.profile-info-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-left: 1px solid #e5e7eb;
+  padding-left: 20px;
+}
+
+.profile-text-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-user-name {
+  font-weight: 600 !important;
+  color: #111827 !important;
+  font-size: 0.95rem !important;
+  line-height: 1.2 !important;
+}
+
+.profile-user-rank {
+  color: #4f46e5 !important;
+  font-weight: 500 !important;
+  font-size: 0.8rem !important;
+}
+
+.user-avatar-frame {
+  width: 42px !important;
+  height: 42px !important;
+}
